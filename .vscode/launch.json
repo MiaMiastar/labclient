@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "在浏览器中打开客户端",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:5180",
+      "webRoot": "${workspaceFolder}/src",
+      "preLaunchTask": "启动客户端 (dev)"
+    }
+  ]
+}
